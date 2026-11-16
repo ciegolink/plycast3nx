@@ -4,7 +4,7 @@ Web-based playout control for [CasparCG](https://github.com/CasparCG/server) –
 
 ## Download
 
-**[⬇ Latest release](https://github.com/ciegolink/plycast3nx/releases/latest)** · Windows 11 · Beta 3.0.11 (no expiry date)
+**[⬇ Latest release](https://github.com/ciegolink/plycast3nx/releases/latest)** · Windows 11
 
 ## Features
 
